@@ -1,12 +1,12 @@
 
 # Sign in
-![](https://drive.google.com/open?id=1YK694o5bJmzPhyISY55avvxYR6ANMs70)
+![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/img/wiki/login2.png)
 
 1. After your enter username and password. Click the login button to peform the login.
 2. If you do not have an account, click here to register.
 
 # Sign up
-![](https://drive.google.com/open?id=1F9LE66xAjyfi2FjvaZQV_ilSuNXWd-d5)
+![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/img/wiki/register2.png)
 
 1. After entering the full information. Click create my account to create an account.
    - Your email must be unique
@@ -15,7 +15,7 @@
 2. If you already have an account. Click here to login.
 
 # Homepage
-![](https://drive.google.com/open?id=1c726zSe4WLD-TPolJXkHdB1GA6QQB81a)
+![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/img/wiki/homepage.png)
 
 1. List of question topics sorted by decreasing time is displayed on the screen.
 2. Column containing topics.
