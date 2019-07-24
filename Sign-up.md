@@ -23,3 +23,4 @@ User must login by this page to use our feature.
 | Valid  | Valid  |Valid  |Invalid | Checked |Show notification `Alphabet, number, underscore, spaces only.`|:heavy_check_mark:| 
 | Valid  | Valid  |Valid  |Valid | Not check |Ask user to check captcha|:heavy_check_mark:| 
 | Existed  | Valid  |Valid  |Valid | Checked |Show notification `This email has been taken.`|:heavy_check_mark:| 
+| Valid | Valid  |Valid  |Valid | Expired |Show notification `Session expired. Please verify again.`|:heavy_check_mark:| 
