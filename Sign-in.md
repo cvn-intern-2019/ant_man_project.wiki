@@ -1,4 +1,5 @@
-## Mock up
+# Specification
+## Prototype
 ![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/img/wiki/login2.png)
 User must login by this page to use our feature.
 ## Item descriptions
