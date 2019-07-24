@@ -2,5 +2,5 @@
 * Specifications
    - Homepage
    - [Sign in](https://github.com/cvn-intern-2019/ant_man_project/wiki/Sign-in)
-   - Sign up
+   - [Sign up](https://github.com/cvn-intern-2019/ant_man_project/wiki/Sign-up)
 * Database
