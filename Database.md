@@ -1,6 +1,6 @@
 # Specification
 ## Diagram
-![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/img/wiki/database diagram.png)
+![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/img/wiki/database%20diagram.png)
 ## Tables
 ### Users
 | Field | Description |
