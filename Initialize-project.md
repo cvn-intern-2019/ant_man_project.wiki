@@ -25,7 +25,10 @@ And add a new mongodb connection:
     ]
 ],
 ```
-<em>**Note:** The default username and password of mongodb is empty.</em>
+<em>**Note:** 
+1.The default username and password of mongodb is empty.
+2. We have configrued it so you don't need to config it.
+</em>
 
 # Initialize database
 Open command line/terminal at your project root and enter:
