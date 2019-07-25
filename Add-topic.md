@@ -1,0 +1,35 @@
+## Mock up
+![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/img/wiki/Addtopic.png)
+
+## Item descriptions
+* Item-1: Text box which user can type the subject of topic.
+* Item-2: Dropdown list contains all categories of topic that is got from database.
+* Item-3: Text area which user type the content of topic
+* Item-4: Users can attach files by clicking this button
+* Item-5: After entering the required information, the user presses this button to create a new topic.
+
+## Operations
+* When user click on item-6, sign up information will be sent for register.
+   - If user provide enough information and all information is valid, a new topic will be created and website will redirect to View topic page.
+   - If user doesn't provide enough information or there are some information is invalid, a notification message will be show.
+## Schema, data
+* Table "Questions", "Users", "Categories", "Attachments".
+## Parameters of request
+* POST/addtopic
+
+| Change type  | Parameters  | Value  | Note  |
+|---|---|---|---|
+| Add  | _token  | String  | Hidden CSRF token  |
+| Add  | Title  | String  | Topic's title  |
+| Add  | Category_id  | String  | Category's id  |
+| Add  | Content  | String  | Topic's content  |
+
+
+## Restriction
+None.
+## Input Requirement
+| Field  | Requirement|
+|---|---|
+| Topic title  | required to enter and limit not to exceed 100 characters |
+| Category| required to choose |
+| Content| required to enter |
