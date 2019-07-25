@@ -18,12 +18,6 @@ If user doesn't have a account, Using this page to create a account.
 * When user click on item-6, sign up information will be sent for register.
    - If user provide enough infomation and all infomation is valid, user will be redirected to sign in page.
    - If user doesn't provide enough infomation or there are some information is invalid, a notification message will be show.
-* Valid Information:
-   - Email must be unique and an email address.
-   - Password must not contain space.
-   - Confirm Password must equal to password field.
-   - Fullname can only contain aphabets, numbers, underscore and space.
-   - Captcha must be confirmed.
 ## Schema
 * Table "Users"
 ## Parameters of request
@@ -36,6 +30,14 @@ If user doesn't have a account, Using this page to create a account.
 | Add  | Password  | String  | User's password  |
 | Add  | Confirm  | String  | Confirm password  |
 | Add  | Fullname  | String  | User's fullname |
+## Input Requirement
+
+| Field  | Requirement|
+|---|---|
+| Email  | unique and must be an email |
+| Password| contain characters with length from 5 to 30 and do not contain spaces |
+| Confirmpassword| must equal to Password |
+| Fullname| only contain aphabet, number, underscore, space |
 ## Restriction
 None.
 ## Checklist
