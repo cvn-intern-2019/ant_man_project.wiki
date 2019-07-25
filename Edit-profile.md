@@ -22,3 +22,5 @@ When you click on the personal information button, the screen will display:
 * item-10: User can describe something about me by entering here.
 * item-11: When you click on the save button, all changes will be saved.
 * item-12: When you click on the reset button, the input form will return to the previous state.
+### Schema, data
+Table "users"
