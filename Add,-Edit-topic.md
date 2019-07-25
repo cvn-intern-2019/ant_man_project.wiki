@@ -10,11 +10,11 @@
 
 ## Operations
 ### Add
-* When user click on item-6:
+* When user click on item-5:
    - If user provide enough information and all information is valid, a new topic will be created and website will redirect to View topic page.
    - If user doesn't provide enough information or there are some information is invalid, a notification message will be show.
 ### Edit
-* The information of that topic will be filled in the corresponding fields, users can edit directly on it. Then click Item-6 to save the changes
+* The information of that topic will be filled in the corresponding fields, users can edit directly on it. Then click Item-5 to save the changes
 
 ## Schema, data
 * Table "Questions", "Users", "Categories", "Attachments".
