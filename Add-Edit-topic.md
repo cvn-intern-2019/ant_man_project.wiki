@@ -9,9 +9,13 @@
 * Item-5: After entering the required information, the user presses this button to create a new topic.
 
 ## Operations
-* When user click on item-6, sign up information will be sent for register.
+### Add
+* When user click on item-6:
    - If user provide enough information and all information is valid, a new topic will be created and website will redirect to View topic page.
    - If user doesn't provide enough information or there are some information is invalid, a notification message will be show.
+### Edit
+* The information of that topic will be filled in the corresponding fields, users can edit directly on it. Then click Item-6 to save the changes
+
 ## Schema, data
 * Table "Questions", "Users", "Categories", "Attachments".
 ## Parameters of request
@@ -23,6 +27,15 @@
 | Add  | Title  | String  | Topic's title  |
 | Add  | Category_id  | String  | Category's id  |
 | Add  | Content  | String  | Topic's content  |
+
+* POST/edittopic
+
+| Change type  | Parameters  | Value  | Note  |
+|---|---|---|---|
+| Edit  | _token  | String  | Hidden CSRF token  |
+| Edit  | Title  | String  | Topic's title  |
+| Edit  | Category_id  | String  | Category's id  |
+| Edit  | Content  | String  | Topic's content  |
 
 
 ## Restriction
