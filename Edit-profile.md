@@ -8,5 +8,17 @@
 * item-4: Function change password of user button
 * item-5: Function manage questions button
 * item-6: Function manage answers button
-* item-7: Function logout button
-* item-8: Email input of function personal information
+* item-7: Function logout button <br/>
+When you click on the personal information button, the screen will display:
+* item-8: Email address box, only viewed but not corrected.
+* item-9: Fullname box
+* item-10: About me box
+* item-11: Button save
+* item-12: Button reset
+### Operations
+![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/img/wiki/editprofile_information2.png)
+* item-8: The email of the user will be displayed. User will not be able to change email.
+* item-9: Users who want to change fullnames will enter here.
+* item-10: User can describe something about me by entering here.
+* item-11: When you click on the save button, all changes will be saved.
+* item-12: When you click on the reset button, the input form will return to the previous state.
