@@ -36,4 +36,4 @@ Table "users"
 ### Operations
 * When the user wants to change the password, the user will enter the old password into the current password box in item-2.
 * The user will then enter the new password in the new password box in item-3 and confirm the password again in the confirm password box in item-4.
-* After entering all the information, the user will click on the save button to save or click on the reset button, the input form will return to the previous state.
+* After entering all the information, the user will click on the save button to save in item-5 or click on the reset button in item-6, the input form will return to the previous state.
