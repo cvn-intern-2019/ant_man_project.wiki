@@ -1,5 +1,5 @@
 ## Mock up
-![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/img/wiki/homepage.png)
+![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/images/wiki/homepage.png)
 
 ## Item descriptions
 * Item-1: List of question topics sorted by decreasing time is displayed on the screen.
