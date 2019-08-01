@@ -1,5 +1,5 @@
 ## Mock up
-![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/img/wiki/specific_topic.png)
+![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/images/wiki/specific_topic.png)
 
 ## Item descriptions
 * Item-1: Avatar and name of user who created the topic.
