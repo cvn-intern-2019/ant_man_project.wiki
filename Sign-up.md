@@ -1,6 +1,6 @@
 # Specification
 ## Prototype
-![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/img/wiki/register2.png)
+![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/images/wiki/register2.png)
 ## Summary
 If user doesn't have a account, Using this page to create a account.
 ## Item descriptions
