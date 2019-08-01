@@ -1,5 +1,5 @@
 ## Mock up
-![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/img/wiki/Logout.png)
+![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/images/wiki/Logout.png)
 ## Item descriptions
 * Item-1: Arrow button.
 * Item-2: Log out button.
