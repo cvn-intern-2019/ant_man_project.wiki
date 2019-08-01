@@ -1,6 +1,6 @@
 # Specification
 ## Prototype
-![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/img/wiki/manage%20question.png)
+![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/images/wiki/manage%20question.png)
 ## Summary
 User use this feature for edit or remove the questions of this user.
 ## Item descriptions
