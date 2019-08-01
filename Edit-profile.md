@@ -1,6 +1,6 @@
 ## Personal information
 ### Mock up
-![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/img/wiki/editprofile_information.png)
+![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/images/wiki/editprofile_information.png)
 ### Item descriptions
 * item-1: Avatar display of user
 * item-2: Change avatar of user
@@ -16,7 +16,7 @@ When you click on the personal information button, the screen will display:
 * item-11: Button save
 * item-12: Button reset
 ### Operations
-![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/img/wiki/editprofile_information2.png)
+![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/images/wiki/editprofile_information2.png)
 * item-8: The email of the user will be displayed. User will not be able to change email.
 * item-9: Users who want to change fullnames will enter here.
 * item-10: User can describe something about me by entering here.
@@ -25,7 +25,7 @@ When you click on the personal information button, the screen will display:
 ### Schema, data
 Table "users"
 ## Change password
-![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/img/wiki/editprofile_changepassword.png)
+![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/images/wiki/editprofile_changepassword.png)
 ### Item descriptions
 * item-1: Function change password button.
 * item-2: Current password box.
