@@ -1,6 +1,6 @@
 # Specification
 ## Prototype
-![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/img/wiki/login2.png)
+![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/images/wiki/login2.png)
 <br/>
 ## Summary
 User must login by this page to use our feature.
