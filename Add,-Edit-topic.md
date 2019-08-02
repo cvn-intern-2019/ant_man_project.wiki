@@ -20,7 +20,7 @@
 * The information of that topic will be filled in the corresponding fields, users can edit directly on it. Then click Item-5 to save the changes
 
 ## Schema, data
-* Table "Questions", "Users", "Categories", "Attachments".
+* Table "Questions", "Users", "Categories".
 ## Parameters of request
 * POST/addtopic
 
@@ -30,6 +30,7 @@
 | Add  | Title  | String  | Topic's title  |
 | Add  | Category_id  | String  | Category's id  |
 | Add  | Content  | String  | Topic's content  |
+| Add  | Attachment_path | String | attachment file's path|
 
 * POST/edittopic
 
@@ -39,6 +40,7 @@
 | Edit  | Title  | String  | Topic's title  |
 | Edit  | Category_id  | String  | Category's id  |
 | Edit  | Content  | String  | Topic's content  |
+| Add  | Attachment_path | String | attachment file's path|
 
 
 ## Restriction
