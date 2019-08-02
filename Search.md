@@ -1,6 +1,6 @@
 # Specification
 ## Prototype
-![](https://github.com/cvn-intern-2019/ant_man_project/blob/master/public/images/wiki/search.png)
+![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/images/wiki/search.png)
 <br/>
 ## Summary
 User use this feature for finding any question.
