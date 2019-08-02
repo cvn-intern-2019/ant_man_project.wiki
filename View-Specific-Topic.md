@@ -6,7 +6,7 @@
 * Item-2: Title of the topic.
 * Item-3: Category of the topic.
 * Item-4: Content of the topic.
-* Item-5: Date and time when the topic created.
+* Item-5: Time when the topic created.
 * Item-6: Total likes of the topic.
 * Item-7: Total dislikes of the topic.
 * Item-8: Total answers of the topic.
@@ -20,7 +20,8 @@
 * Item-16: Total likes of the answer.
 * Item-17: Total dislikes of the answer.
 * Item-18: If the signed-in user is the one who answered the topic, edit button will be showed.
-* Item-10: If the signed-in user is the one who created the topic, best answer button will be showed.
+* Item-19: If the signed-in user is the one who created the topic, best answer button will be showed.
+* Item-10: Time when the answer created.
 ## Operations
 * When user access this page:
    - If user has not logged in yet, the page will look like the below picture.
