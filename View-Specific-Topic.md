@@ -46,6 +46,7 @@
 * Table "Questions", "Users", "Notifications", "Categories"
 ## Parameters of request
 * GET /
+* POST /
 ## Restriction
 None.
 ## Checklist
