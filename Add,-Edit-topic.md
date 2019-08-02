@@ -2,7 +2,7 @@
 ### Add
 ![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/images/wiki/Addtopic.png)
 ### Edit
-![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/images/wiki/Edittopicpng.png)
+![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/images/wiki/Edittopic.png)
 
 ## Item descriptions
 * Item-1: Text box which user can type the subject of topic.
