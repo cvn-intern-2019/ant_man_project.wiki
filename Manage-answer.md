@@ -1,6 +1,6 @@
 # Specification
 ## Prototype
-![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/images/wiki/manage%20answer.png)
+![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/images/wiki/manage_answer.png)
 ## Summary
 User use this feature for edit the answers of this user.
 ## Item descriptions
