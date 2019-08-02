@@ -1,5 +1,5 @@
 ## Mock up
-![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/images/wiki/specific_topic.png)
+![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/images/wiki/specific_topica.png)
 
 ## Item descriptions
 * Item-1: Avatar and name of user who created the topic.
@@ -24,11 +24,11 @@
 ## Operations
 * When user access this page:
    - If user has not logged in yet, the page will look like the below picture.
-![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/images/wiki/specific_topic2.png)
+![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/images/wiki/specific_topic2a.png)
    - If user is neither the one who created the topic nor the one who answered, the page will look like the below picture.
-![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/images/wiki/specific_topic1.png)
+![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/images/wiki/specific_topic1a.png)
    - If user is the one who created the topic, the page will look like the below picture.
-![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/images/wiki/specific_topic3.png)
+![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/images/wiki/specific_topic3a.png)
 * When user click on the Item-6, user will like the topic. Total likes of the topic will be increased by 1.
 * When user click on the Item-7, user will dislike the topic. Total dislikes of the topic will be increased by 1.
 * When user click on the Item-9, user will be navigated to the edit question page.
