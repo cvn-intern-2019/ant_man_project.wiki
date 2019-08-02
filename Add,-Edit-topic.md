@@ -7,8 +7,8 @@
 ## Item descriptions
 * Item-1: Text box which user can type the subject of topic.
 * Item-2: Dropdown list contains all categories of topic that is got from database.
-* Item-3: Text area which user type the content of topic
-* Item-4: Users can attach files by clicking this button
+* Item-3: Users can attach files by clicking this button or drag and drop file to this area
+* Item-4:  Text area which user type the content of topic
 * Item-5: After entering the required information, the user presses this button to create a new topic.
 
 ## Operations
