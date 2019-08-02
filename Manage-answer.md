@@ -5,10 +5,9 @@
 User use this feature for edit the answers of this user.
 ## Item descriptions
 * Item-1 Title of question.
-* Item-2 cotent of answer.
-* Item-3 created time of answer.
-* Item-4 category of question.
-* Item-5 edit answer.
+* Item-2 Content of answer.
+* Item-3 Created time of answer.
+* Item-4 Edit answer.
 ## Operations
 * When user access this page:
    - If user has not logged in yet, user will be redirected to sign in page.
