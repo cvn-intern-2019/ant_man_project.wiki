@@ -27,7 +27,7 @@ And add a new mongodb connection:
 ```
 <em>**Note**: 
 * The default username and password of mongodb is empty.
-* We have configrued it so you don't need to configrue it.
+* We have configured it so you don't need to configure it.
 </em>
 
 # Initialize database
