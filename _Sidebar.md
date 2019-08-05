@@ -5,6 +5,7 @@
    - [Sign up](https://github.com/cvn-intern-2019/ant_man_project/wiki/Sign-up)
    - [Sign out](https://github.com/cvn-intern-2019/ant_man_project/wiki/Sign-out)
    - [Search](https://github.com/cvn-intern-2019/ant_man_project/wiki/Search)
+   - [Search result](https://github.com/cvn-intern-2019/ant_man_project/wiki/Search-result)
    - [Add/Edit topic](https://github.com/cvn-intern-2019/ant_man_project/wiki/Add,-Edit-topic)
    - [Edit profile](https://github.com/cvn-intern-2019/ant_man_project/wiki/Edit-profile)
    - [Manage answer](https://github.com/cvn-intern-2019/ant_man_project/wiki/Manage-answer)
