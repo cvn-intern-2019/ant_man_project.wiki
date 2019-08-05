@@ -15,7 +15,7 @@ User use this feature for finding any question.
 * When user click at item-2, user will be redirected to view search result.
 * When user click at one of items in result list of item-3, user will be redirected to topic view of the question which user has clicked.
 ## Schema, data
-* Table "Questions"
+* Table "antman_questions"
 ## Parameters of request
 * GET /search
 
