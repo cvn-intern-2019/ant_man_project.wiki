@@ -2,7 +2,7 @@
 ## Diagram
 ![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/images/wiki/database%20diagram.png)
 ## Tables
-### Users
+### antman_users
 | Field | Description |
 |---|---|
 |_id|create automatic|
@@ -11,7 +11,7 @@
 |password|hash string of user's password|
 |about_me|user's short description|
 
-### Questions
+### antman_questions
 | Field | Description |
 |---|---|
 |_id|create automatic|
@@ -26,7 +26,7 @@
 |Total_answer|summary of answer count|
 
 
-### Answers
+### antman_answers
 | Field | Description |
 |---|---|
 |_id|create automatic|
@@ -38,22 +38,23 @@
 |Total_dislike|summary of dislike count|
 
 
-### Categories
+### antman_categories
 | Field | Description |
 |---|---|
 |_id|create automatic|
 |name|category's name|
 
-### Notifications
+### antman_notifications
 | Field | Description |
 |---|---|
 |_id|create automatic|
-|content|notification's content|
 |user_id|who will be notified|
-|postable_id|id of answer or question which this attachment belong to|
-|postable_type|decide which this attachment belong to "question" or "answer"|
+|actor_id|who make the action|
+|action|which create a notification|
+|target|which the notification talk about (answer or question)|
+|question_id|id of question which having a notification|
 
-### User_Question_Answer
+### antman_user_question_answer
 | Field | Description |
 |---|---|
 |action|"like" or "dislike"|
