@@ -19,7 +19,7 @@ If user doesn't have a account, Using this page to create a account.
    - If user provide enough infomation and all infomation is valid, user will be redirected to sign in page.
    - If user doesn't provide enough infomation or there are some information is invalid, a notification message will be show.
 ## Schema
-* Table "Users"
+* Table "antman_users"
 ## Parameters of request
 * POST /signup
 
