@@ -14,7 +14,7 @@ composer install
 ````
 # Connect laravel and mongodb
    - You can change default database connection name in .evn and config/database.php or you can use our default value.
-   - Create default data by using command in your project directory.
+   - Create default data, search index by using command in your project directory.
 ````
 php artisan db:seed
 ````
