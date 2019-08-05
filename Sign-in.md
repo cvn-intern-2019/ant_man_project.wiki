@@ -18,7 +18,7 @@ User must login by this page to use our feature.
    - If email and password mismatched, user will be ask to re-check and enter correct login information.
    - If user doesn't provide enough infomation, a notification message will be show.
 ## Schema, data
-* Table "Users"
+* Table "antman_users"
 ## Parameters of request
 * POST /signin
 
