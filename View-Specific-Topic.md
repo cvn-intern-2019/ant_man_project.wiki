@@ -43,7 +43,7 @@
 * When user click on the Item-18, user will be navigated to the edit answer page which is quite similar to view topic page.
 * When user click on the Item-19, user will choose that answer is the best answer to the question.
 ## Schema, data
-* Table "Questions", "Users", "Notifications", "Categories"
+* Table "antman_questions", "antman_users", "antman_notifications", "antman_categories", "antman_user_question_answer"
 ## Parameters of request
 * GET /
 * POST /
