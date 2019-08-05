@@ -1,4 +1,4 @@
-## Mock up
+## Prototype
 ![](https://github.com/cvn-intern-2019/ant_man_project/blob/master/public/images/wiki/homepage.png)
 
 ## Item descriptions
