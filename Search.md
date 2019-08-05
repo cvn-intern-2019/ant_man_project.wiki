@@ -12,7 +12,7 @@ User use this feature for finding any question.
 * When user enter input in item-1:
    - Keyword from item-1 with be sent for searching.
    - The search result will be showed like item-3
-* When user click at item-2, user will be redirected to topic view of the best matching result.
+* When user click at item-2, user will be redirected to view search result.
 * When user click at one of items in result list of item-3, user will be redirected to topic view of the question which user has clicked.
 ## Schema, data
 * Table "Questions"
