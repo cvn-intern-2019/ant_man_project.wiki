@@ -10,6 +10,7 @@
    - [Manage answer](https://github.com/cvn-intern-2019/ant_man_project/wiki/Manage-answer)
    - [Manage question](https://github.com/cvn-intern-2019/ant_man_project/wiki/Manage-question)
    - [View specific topic](https://github.com/cvn-intern-2019/ant_man_project/wiki/View-Specific-Topic)
+   - [View another profile](https://github.com/cvn-intern-2019/ant_man_project/wiki/View-another-profile)
    - [About us](https://github.com/cvn-intern-2019/ant_man_project/wiki/About-us)
 * [Initialize](https://github.com/cvn-intern-2019/ant_man_project/wiki/Initialize-project)
 * [Database](https://github.com/cvn-intern-2019/ant_man_project/wiki/Database)
