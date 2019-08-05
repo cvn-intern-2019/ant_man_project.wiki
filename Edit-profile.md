@@ -1,5 +1,5 @@
 ## Personal information
-### Mock up
+### Prototype
 ![](https://github.com/cvn-intern-2019/ant_man_project/blob/master/public/images/wiki/editprofile_information.png)
 ### Item descriptions
 * item-1: Avatar display of user
