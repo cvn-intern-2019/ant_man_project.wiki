@@ -23,7 +23,7 @@ When you click on the personal information button, the screen will display:
 * item-11: When you click on the save button, all changes will be saved.
 * item-12: When you click on the reset button, the input form will return to the previous state.
 ### Schema, data
-Table "users"
+Table "antman_users"
 ## Change password
 ![](https://github.com/cvn-intern-2019/ant_man_project/blob/master/public/images/wiki/editprofile_changepassword.png)
 ### Item descriptions
