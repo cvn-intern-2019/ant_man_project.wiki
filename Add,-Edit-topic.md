@@ -20,7 +20,7 @@
 * The information of that topic will be filled in the corresponding fields, users can edit directly on it. Then click Item-5 to save the changes
 
 ## Schema, data
-* Table "Questions", "Users", "Categories".
+* Table "antman_questions", "antman_users", "antman_categories".
 ## Parameters of request
 * POST/addtopic
 
