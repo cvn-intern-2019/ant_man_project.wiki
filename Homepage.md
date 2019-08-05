@@ -23,7 +23,7 @@
 * When user click on the Item-7, website will navigate to this account’s personal page
 * When user click on the Item-2: Website will navigate to this specific topic page.
 ## Schema, data
-* Table "Questions", "Users", "Notifications", "Categories"
+* Table "antman_questions", "antman_users", "antman_notifications", "antman_categories"
 ## Parameters of request
 * GET /
 ## Restriction
