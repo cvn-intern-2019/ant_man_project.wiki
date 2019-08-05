@@ -17,7 +17,7 @@ User use this feature for edit or remove the questions of this user.
 * When user click on item-4, user will be redirected to view Edit topic of this topic.
 * When user click on item-5, the confirm message will be shown and this topic will be removed if user confirm "Yes".
 ## Schema, data
-* Table "Questions"
+* Table "antman_questions", "antman_answers"
 ## Parameters of request
 * GET /question/edit or /question/remove
 
