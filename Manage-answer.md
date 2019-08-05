@@ -15,7 +15,7 @@ User use this feature for edit the answers of this user.
 * When user click on item-1, user will be redirected to view topic of the clicked topic.
 * When user click on item-5, user will be redirected to view edit of this answer.
 ## Schema, data
-* Table "Answers"
+* Table "antman_answers"
 ## Parameters of request
 * GET /answer/edit
 
