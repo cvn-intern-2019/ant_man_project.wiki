@@ -37,7 +37,7 @@ If user doesn't have a account, Using this page to create a account.
 | Email  | unique and must be an email |
 | Password| contain characters with length from 5 to 30 and do not contain spaces |
 | Confirmpassword| must equal to Password |
-| Fullname| only contain aphabet, number, underscore, space |
+| Fullname| maximum character is 50 |
 ## Restriction
 None.
 ## Checklist
