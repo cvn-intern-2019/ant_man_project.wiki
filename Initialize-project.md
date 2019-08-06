@@ -5,7 +5,7 @@
 # Create project by laravel
    - You need to copy the source code from github because we already have sample data in the database.
 ```
-git clone https://github.com/cvn-intern-2019/ant_man_project.git ant_man_project
+git clone https://github.com/cvn-intern-2019/ant_man_project.git
 ````
    - rename file .evn.example to .evn in project folder.
    - Install all dependency libary by run command in your project folder.
