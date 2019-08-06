@@ -24,8 +24,21 @@ When you click on the personal information button, the screen will display:
 * item-12: When you click on the reset button, the input form will return to the previous state.
 ### Schema, data
 Table "antman_users"
+## Input Requirement
+
+| Field  | Requirement|
+|---|---|
+| Fullname| Below 50 characters include spaces |
+| About me| Below 500 characters include spaces |
 ## Change password
 ![](https://github.com/cvn-intern-2019/ant_man_project/blob/master/public/images/wiki/editprofile_changepassword.png)
+## Input Requirement
+
+| Field  | Requirement|
+|---|---|
+| Curent password| Same as the current password |
+| New password| Over 5 characters and less than 30 characters, there are special characters and no spaces |
+| Confirm password|Confirm the new password |
 ### Item descriptions
 * item-1: Function change password button.
 * item-2: Current password box.
