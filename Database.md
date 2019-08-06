@@ -1,6 +1,6 @@
 # Specification
 ## Diagram
-![](https://github.com/cvn-intern-2019/ant_man_project/blob/develop/public/images/wiki/database%20diagram.png)
+![](https://github.com/cvn-intern-2019/ant_man_project/blob/master/public/images/wiki/database%20diagram.png)
 ## Tables
 ### antman_users
 | Field | Description |
@@ -53,6 +53,7 @@
 |action|which create a notification|
 |target|which the notification talk about (answer or question)|
 |question_id|id of question which having a notification|
+|is_read|show the status of notification|
 
 ### antman_user_question_answer
 | Field | Description |
