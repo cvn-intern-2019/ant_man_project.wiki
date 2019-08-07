@@ -51,3 +51,4 @@ None.
 | Topic title  | required to enter and limit not to exceed 100 characters |
 | Category| required to choose |
 | Content| required to enter, using markdown standard |
+| Attachment| Zip, rar only |
