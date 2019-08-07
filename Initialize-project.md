@@ -13,6 +13,10 @@ git clone https://github.com/cvn-intern-2019/ant_man_project.git
 composer install
 ````
    - copy default_avatar.png, antman_avatar.png from public/images/resource to storage/app/public/avatars
+   - create storage link using below command.
+```
+php artisan storage:link
+````
 # Connect laravel and mongodb
    - You can change default database connection name in .evn and config/database.php or you can use our default value.
    - Create default data, search index by using command in your project directory.
