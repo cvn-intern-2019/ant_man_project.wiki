@@ -13,7 +13,7 @@
 * Item-9: If the signed-in user is the one who created the topic, edit button will be showed.
 * Item-10: If the signed-in user is the one who created the topic, delete button will be showed.
 * Item-11: Markdown editor.
-* Item-12: Attachments button. 
+* Item-12: Add attachments (zip, rar only). 
 * Item-13: Submit button.
 * Item-14: Avatar and name of user who answered the topic.
 * Item-15: Content of the answer.
