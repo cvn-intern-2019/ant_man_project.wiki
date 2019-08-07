@@ -55,7 +55,7 @@
 |question_id|id of question which having a notification|
 |is_read|show the status of notification|
 
-### antman_user_question_answer
+### antman_like_dislike
 | Field | Description |
 |---|---|
 |action|"like" or "dislike"|
